@@ -1,5 +1,5 @@
 Welcome to the stjava wiki!
-## 제목
+## github 1day
 여기는 github 연습 
 * 리스트1
 * 리스트2
